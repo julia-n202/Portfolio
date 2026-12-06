@@ -1,0 +1,83 @@
+<!--
+/**
+* @license
+* MyFonts Webfont Build ID 620706
+*
+* The fonts listed in this notice are subject to the End User License
+* Agreement(s) entered into by the website owner. All other parties are
+* explicitly restricted from using the Licensed Webfonts(s).
+*
+* You may obtain a valid license from one of MyFonts official sites.
+* http://www.fonts.com
+* http://www.myfonts.com
+* http://www.linotype.com
+*
+*/
+-->
+
+<!-- Psst, plusieurs interactions secrètes vous attendent !
+Sur la pomme, essayez : de la cliquer; de la secouer; de rester inactif...
+Amusez-vous bien ! :^)
+-->
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio { Julia Nguyen }</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gasoek+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="page-home">
+
+    <header class="header-nav">
+        <h1 class="main-title">psst, on crée<br>ensemble ?</h1>
+        <nav class="nav-links">
+            <a href="index.html">home ()</a>
+            <a href="about.html">à propos</a>
+            <a href="assets/Julia-NGUYEN_CV.pdf" target="_blank">cv ()</a>
+        </nav>
+    </header>
+
+    <div class="circle-layer" id="circle-layer"></div>
+
+    <p class="consigne"> { <mark class="red">Nourris la pomme</mark> } pour savourer les projets !  </p>
+
+    <aside class="home-sidebar">
+        <button type="button" class="filter-btn" data-filter="interaction">{ coding }</button>
+        <button type="button" class="filter-btn" data-filter="uiux">{ interface }</button>
+        <button type="button" class="filter-btn" data-filter="livre">{ livres-jeux }</button>
+        <button type="button" class="filter-btn" data-filter="illustration">{ illustration }</button>
+    </aside>
+
+    <button id="mode-toggle" class="mode-toggle">mode standard ()</button>
+
+    <main class="playground">
+        <div class="mascot-container" id="mascot">
+            <img src="assets/apple_neutral.png" alt="Mascotte" id="mascot-img">
+        </div>
+        <div id="bubble-container"></div>
+    </main>
+
+    <main class="scroll-layer" id="scroll-layer">
+        <div class="home-grid" id="home-grid"></div>
+    </main>
+
+    <div class="preview-overlay" id="preview-overlay">
+        <button class="preview-close" id="preview-close" aria-label="Fermer">✕</button>
+        <img class="preview-image" id="preview-image" alt="Aperçu de l'illustration">
+    </div>
+
+    <footer class="fixed-footer">
+        <a href="mailto:julia.nguyen.202@gmail.com">julia.nguyen.202@gmail.com</a>
+        <span>julia nguyen</span>
+        <span>creative technologist</span>
+        <a href="assets/Julia-NGUYEN_CV.pdf" target="_blank">curriculum vitae</a>
+    </footer>
+
+</body>
+</html>

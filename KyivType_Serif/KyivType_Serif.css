@@ -1,0 +1,148 @@
+/**
+ * @license
+ * MyFonts Webfont Build ID 3867246, 2020-12-16T11:57:38-0500
+ * 
+ * The fonts listed in this notice are subject to the End User License
+ * Agreement(s) entered into by the website owner. All other parties are 
+ * explicitly restricted from using the Licensed Webfonts(s).
+ * 
+ * You may obtain a valid license at the URLs below.
+ * 
+ * Webfont: KyivType Serif Thin by Dmitry Rastvortsev
+ * URL: https://www.myfonts.com/collections/dmitry-rastvortsev-foundry
+
+ * Webfont: KyivType Serif Light by Dmitry Rastvortsev
+ * URL: https://www.myfonts.com/collections/dmitry-rastvortsev-foundry
+
+ * Webfont: KyivType Serif Light2 by Dmitry Rastvortsev
+ * URL: https://www.myfonts.com/collections/dmitry-rastvortsev-foundry
+
+ * Webfont: KyivType Serif Light3 by Dmitry Rastvortsev
+ * URL: https://www.myfonts.com/collections/dmitry-rastvortsev-foundry
+
+ * Webfont: KyivType Serif Regular by Dmitry Rastvortsev
+ * URL: https://www.myfonts.com/collections/dmitry-rastvortsev-foundry
+
+ * Webfont: KyivType Serif Regular2 by Dmitry Rastvortsev
+ * URL: https://www.myfonts.com/collections/dmitry-rastvortsev-foundry
+
+ * Webfont: KyivType Serif Regular3 by Dmitry Rastvortsev
+ * URL: https://www.myfonts.com/collections/dmitry-rastvortsev-foundry
+
+ * Webfont: KyivType Serif Medium by Dmitry Rastvortsev
+ * URL: https://www.myfonts.com/collections/dmitry-rastvortsev-foundry
+
+ * Webfont: KyivType Serif Medium2 by Dmitry Rastvortsev
+ * URL: https://www.myfonts.com/collections/dmitry-rastvortsev-foundry
+
+ * Webfont: KyivType Serif Medium3 by Dmitry Rastvortsev
+ * URL: https://www.myfonts.com/collections/dmitry-rastvortsev-foundry
+
+ * Webfont: KyivType Serif Bold by Dmitry Rastvortsev
+ * URL: https://www.myfonts.com/collections/dmitry-rastvortsev-foundry
+
+ * Webfont: KyivType Serif Bold2 by Dmitry Rastvortsev
+ * URL: https://www.myfonts.com/collections/dmitry-rastvortsev-foundry
+
+ * Webfont: KyivType Serif Bold3 by Dmitry Rastvortsev
+ * URL: https://www.myfonts.com/collections/dmitry-rastvortsev-foundry
+
+ * Webfont: KyivType Serif Heavy by Dmitry Rastvortsev
+ * URL: https://www.myfonts.com/collections/dmitry-rastvortsev-foundry
+
+ * Webfont: KyivType Serif Heavy2 by Dmitry Rastvortsev
+ * URL: https://www.myfonts.com/collections/dmitry-rastvortsev-foundry
+
+ * Webfont: KyivType Serif Heavy3 by Dmitry Rastvortsev
+ * URL: https://www.myfonts.com/collections/dmitry-rastvortsev-foundry
+
+ * Webfont: KyivType Serif Black by Dmitry Rastvortsev
+ * URL: https://www.myfonts.com/collections/dmitry-rastvortsev-foundry
+
+ * Webfont: KyivType Serif Black2 by Dmitry Rastvortsev
+ * URL: https://www.myfonts.com/collections/dmitry-rastvortsev-foundry
+
+ * Webfont: KyivType Serif Black3 by Dmitry Rastvortsev
+ * URL: https://www.myfonts.com/collections/dmitry-rastvortsev-foundry
+ 
+ * © 2026 MyFonts Inc. */
+
+
+  
+@font-face {
+  font-family: "KyivTypeSerifMedium";
+  src: url('webFonts/KyivTypeSerifMedium/font.woff2') format('woff2'), url('webFonts/KyivTypeSerifMedium/font.woff') format('woff');
+}
+@font-face {
+  font-family: "KyivTypeSerifThin";
+  src: url('webFonts/KyivTypeSerifThin/font.woff2') format('woff2'), url('webFonts/KyivTypeSerifThin/font.woff') format('woff');
+}
+@font-face {
+  font-family: "KyivTypeSerifHeavy3";
+  src: url('webFonts/KyivTypeSerifHeavy3/font.woff2') format('woff2'), url('webFonts/KyivTypeSerifHeavy3/font.woff') format('woff');
+}
+@font-face {
+  font-family: "KyivTypeSerifMedium3";
+  src: url('webFonts/KyivTypeSerifMedium3/font.woff2') format('woff2'), url('webFonts/KyivTypeSerifMedium3/font.woff') format('woff');
+}
+@font-face {
+  font-family: "KyivTypeSerifBold3";
+  src: url('webFonts/KyivTypeSerifBold3/font.woff2') format('woff2'), url('webFonts/KyivTypeSerifBold3/font.woff') format('woff');
+}
+@font-face {
+  font-family: "KyivTypeSerifHeavy";
+  src: url('webFonts/KyivTypeSerifHeavy/font.woff2') format('woff2'), url('webFonts/KyivTypeSerifHeavy/font.woff') format('woff');
+}
+@font-face {
+  font-family: "KyivTypeSerifMedium2";
+  src: url('webFonts/KyivTypeSerifMedium2/font.woff2') format('woff2'), url('webFonts/KyivTypeSerifMedium2/font.woff') format('woff');
+}
+@font-face {
+  font-family: "KyivTypeSerifLight";
+  src: url('webFonts/KyivTypeSerifLight/font.woff2') format('woff2'), url('webFonts/KyivTypeSerifLight/font.woff') format('woff');
+}
+@font-face {
+  font-family: "KyivTypeSerifBold2";
+  src: url('webFonts/KyivTypeSerifBold2/font.woff2') format('woff2'), url('webFonts/KyivTypeSerifBold2/font.woff') format('woff');
+}
+@font-face {
+  font-family: "KyivTypeSerifLight2";
+  src: url('webFonts/KyivTypeSerifLight2/font.woff2') format('woff2'), url('webFonts/KyivTypeSerifLight2/font.woff') format('woff');
+}
+@font-face {
+  font-family: "KyivTypeSerifRegular3";
+  src: url('webFonts/KyivTypeSerifRegular3/font.woff2') format('woff2'), url('webFonts/KyivTypeSerifRegular3/font.woff') format('woff');
+}
+@font-face {
+  font-family: "KyivTypeSerifLight3";
+  src: url('webFonts/KyivTypeSerifLight3/font.woff2') format('woff2'), url('webFonts/KyivTypeSerifLight3/font.woff') format('woff');
+}
+@font-face {
+  font-family: "KyivTypeSerifBold";
+  src: url('webFonts/KyivTypeSerifBold/font.woff2') format('woff2'), url('webFonts/KyivTypeSerifBold/font.woff') format('woff');
+}
+@font-face {
+  font-family: "KyivTypeSerifHeavy2";
+  src: url('webFonts/KyivTypeSerifHeavy2/font.woff2') format('woff2'), url('webFonts/KyivTypeSerifHeavy2/font.woff') format('woff');
+}
+@font-face {
+  font-family: "KyivTypeSerifRegular2";
+  src: url('webFonts/KyivTypeSerifRegular2/font.woff2') format('woff2'), url('webFonts/KyivTypeSerifRegular2/font.woff') format('woff');
+}
+@font-face {
+  font-family: "KyivTypeSerifBlack";
+  src: url('webFonts/KyivTypeSerifBlack/font.woff2') format('woff2'), url('webFonts/KyivTypeSerifBlack/font.woff') format('woff');
+}
+@font-face {
+  font-family: "KyivTypeSerifBlack2";
+  src: url('webFonts/KyivTypeSerifBlack2/font.woff2') format('woff2'), url('webFonts/KyivTypeSerifBlack2/font.woff') format('woff');
+}
+@font-face {
+  font-family: "KyivTypeSerifRegular";
+  src: url('webFonts/KyivTypeSerifRegular/font.woff2') format('woff2'), url('webFonts/KyivTypeSerifRegular/font.woff') format('woff');
+}
+@font-face {
+  font-family: "KyivTypeSerifBlack3";
+  src: url('webFonts/KyivTypeSerifBlack3/font.woff2') format('woff2'), url('webFonts/KyivTypeSerifBlack3/font.woff') format('woff');
+}
+
